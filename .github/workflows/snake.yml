@@ -19,7 +19,7 @@ jobs:
       - name: Check out profile repository
         uses: actions/checkout@v4
 
-      - name: Generate live light and dark contribution calendars
+      - name: Generate live sunflower GitHub widgets
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USER: ${{ github.repository_owner }}
@@ -30,8 +30,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=%23EF4444&color_dots=%2307569B,%23168DE2,%235BB9F2,%23DDF2FF,%23FFE58A
-            dist/github-contribution-grid-snake-dark.svg?color_snake=%23FFE58A&color_dots=%2307569B,%23168DE2,%235BB9F2,%23DDF2FF,%23FFE58A
+            dist/github-contribution-grid-snake.svg?color_snake=%23D9901D&color_dots=%23F5F0DB,%23E9DEAC,%23F4D367,%23E6AD32,%236F984B
+            dist/github-contribution-grid-snake-dark.svg?color_snake=%23FFE27A&color_dots=%23222A1F,%23615020,%23A87922,%23E4AF35,%2391AD56
 
       - name: Publish generated animation
         uses: crazy-max/ghaction-github-pages@v3.1.0
