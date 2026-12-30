@@ -3,11 +3,11 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/arcade-header-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/arcade-header-light.svg" />
-  <img src="./assets/arcade-header-light.svg" width="100%" alt="Anushka Sarkar, full-stack developer working on applied AI and cloud engineering, in a neon arcade code studio." />
+  <img src="./assets/arcade-header-light.svg" width="100%" alt="Anushka Sarkar, full-stack developer focused on applied AI and cloud engineering." />
 </picture>
 
 <p>
-  <a href="https://anu-devfolio.vercel.app/">🎮 Portfolio</a> ·
+  <a href="https://anu-devfolio.vercel.app/">Portfolio</a> ·
   <a href="https://linkedin.com/in/anushka-sarkar-07b2502b9">LinkedIn</a> ·
   <a href="mailto:sarkaranushka614@gmail.com">Email</a> ·
   <a href="https://github.com/Anu1606-dev?tab=repositories">Project library</a>
@@ -15,45 +15,47 @@
 
 </div>
 
-## 🎀 Player HUD
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/arcade-profile-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/arcade-profile-light.svg" />
-    <img src="./assets/arcade-profile-light.svg" width="48%" alt="Anushka's player profile: B.Tech in Information Technology at Guru Nanak Institute of Technology, Kolkata; full-stack development with React, TypeScript, Node.js and FastAPI; applied AI, cloud architecture, observability and RAG evaluation." />
-  </picture>&nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anu1606-dev/Anu1606-dev/output/arcade-stats-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Anu1606-dev/Anu1606-dev/output/arcade-stats-light.svg" />
-    <img src="https://raw.githubusercontent.com/Anu1606-dev/Anu1606-dev/output/arcade-stats-light.svg" width="48%" alt="Live GitHub player stats: commits, pull requests, and stars received." />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anu1606-dev/Anu1606-dev/output/arcade-languages-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Anu1606-dev/Anu1606-dev/output/arcade-languages-light.svg" />
-    <img src="https://raw.githubusercontent.com/Anu1606-dev/Anu1606-dev/output/arcade-languages-light.svg" width="100%" alt="Live skill tree showing the language mix across Anushka's public GitHub repositories." />
-  </picture>
-</p>
-
-## 🩷 Contribution Quest · Commit Grid
+## 🌿 GitHub Activity
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anu1606-dev/Anu1606-dev/output/arcade-contributions-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Anu1606-dev/Anu1606-dev/output/arcade-contributions-light.svg" />
-    <img src="https://raw.githubusercontent.com/Anu1606-dev/Anu1606-dev/output/arcade-contributions-light.svg" width="100%" alt="Live color-coded contribution grid, styled as a neon arcade game board." />
+    <img src="https://raw.githubusercontent.com/Anu1606-dev/Anu1606-dev/output/arcade-contributions-light.svg" width="100%" alt="Live, color-coded GitHub contribution history for the past year." />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anu1606-dev/Anu1606-dev/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Anu1606-dev/Anu1606-dev/output/github-contribution-grid-snake.svg" />
-    <img src="https://raw.githubusercontent.com/Anu1606-dev/Anu1606-dev/output/github-contribution-grid-snake.svg" width="100%" alt="Animated neon snake collecting contribution squares across Anushka's GitHub activity grid." />
+    <img src="https://raw.githubusercontent.com/Anu1606-dev/Anu1606-dev/output/github-contribution-grid-snake.svg" width="100%" alt="Animated lavender and rose snake moving across Anushka's GitHub contribution grid." />
   </picture>
 </p>
 
-## ✨ Current Quests · Featured Builds
+## 👩🏻‍💻 About & GitHub Stats
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/arcade-profile-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/arcade-profile-light.svg" />
+    <img src="./assets/arcade-profile-light.svg" width="48%" alt="About Anushka: B.Tech in Information Technology at Guru Nanak Institute of Technology, Kolkata; full-stack development, applied AI and developer tooling." />
+  </picture>&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anu1606-dev/Anu1606-dev/output/arcade-stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Anu1606-dev/Anu1606-dev/output/arcade-stats-light.svg" />
+    <img src="https://raw.githubusercontent.com/Anu1606-dev/Anu1606-dev/output/arcade-stats-light.svg" width="48%" alt="Live GitHub stats: commits, pull requests, and stars received." />
+  </picture>
+</p>
+
+## 🧩 Tech Stack
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anu1606-dev/Anu1606-dev/output/arcade-languages-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Anu1606-dev/Anu1606-dev/output/arcade-languages-light.svg" />
+    <img src="https://raw.githubusercontent.com/Anu1606-dev/Anu1606-dev/output/arcade-languages-light.svg" width="100%" alt="Live language mix across Anushka's public GitHub repositories, plus core engineering tools." />
+  </picture>
+</p>
+
+## ✨ Selected Projects
 
 <div align="center">
   <a href="https://github.com/Anu1606-dev/Nexora">
@@ -100,4 +102,4 @@
   <a href="https://github.com/Anu1606-dev/cloud-devops-ai-labs">Cloud + DevOps AI Labs</a>
 </sub></p>
 
-<p align="center"><sub>Built with curiosity, care, and a little extra sparkle ✨💖</sub></p>
+<p align="center"><sub>Building thoughtful software across full-stack, applied AI, and cloud engineering. ✨</sub></p>

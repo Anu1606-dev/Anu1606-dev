@@ -19,7 +19,7 @@ jobs:
       - name: Check out profile repository
         uses: actions/checkout@v4
 
-      - name: Generate live arcade profile widgets
+      - name: Generate live profile widgets
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USER: ${{ github.repository_owner }}
@@ -30,8 +30,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=%236A3F79&color_dots=%23F7EDF8,%23EBCDE9,%23CF9DE1,%23A774E3,%23EB60B8
-            dist/github-contribution-grid-snake-dark.svg?color_snake=%23FF76D2&color_dots=%2325172D,%2358304E,%23884A9C,%23C05FD4,%23FF70C8
+            dist/github-contribution-grid-snake.svg?color_snake=%23805DA8&color_dots=%23F0EDF4,%23D9CDE7,%23BBA7D2,%239579B8,%23D778A6
+            dist/github-contribution-grid-snake-dark.svg?color_snake=%23D99AC0&color_dots=%23292631,%2351425E,%23735B87,%239E7BB8,%23DE91B8
 
       - name: Publish generated animation
         uses: crazy-max/ghaction-github-pages@v3.1.0

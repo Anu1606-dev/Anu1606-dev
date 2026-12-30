@@ -33,32 +33,32 @@ const projects = [
 
 const palettes = {
   light: {
-    panel: "#FFF9FD",
-    border: "#DABAE7",
-    ink: "#39234F",
-    muted: "#766082",
-    blue: "#E4F8FD",
-    lilac: "#F0E1FF",
-    yellow: "#FFF0CF",
-    pink: "#FFE0F3",
-    chipInk: "#512D69",
-    purple: "#9865DE",
-    cyan: "#5AC6D3",
-    rose: "#E94FAE",
+    panel: "#FFFEFF",
+    border: "#D8D0E5",
+    ink: "#302A3D",
+    muted: "#6F687C",
+    blue: "#E7F2F5",
+    lilac: "#F0ECF8",
+    yellow: "#F7F1E5",
+    pink: "#F7EAF1",
+    chipInk: "#453B55",
+    purple: "#8063B8",
+    cyan: "#66AEBB",
+    rose: "#D276A5",
   },
   dark: {
-    panel: "#1B1429",
-    border: "#815991",
-    ink: "#FFF2FF",
-    muted: "#D7C6E3",
-    blue: "#18313B",
-    lilac: "#392044",
-    yellow: "#47331F",
-    pink: "#48203F",
-    chipInk: "#F4DFF2",
-    purple: "#BD7CFA",
-    cyan: "#75DDE4",
-    rose: "#FF76D2",
+    panel: "#191923",
+    border: "#49465B",
+    ink: "#F7F4FB",
+    muted: "#B9B3C4",
+    blue: "#222D31",
+    lilac: "#302A39",
+    yellow: "#332F28",
+    pink: "#342731",
+    chipInk: "#E7E0F0",
+    purple: "#B89AE2",
+    cyan: "#8CCBD2",
+    rose: "#E29AC0",
   },
 };
 
@@ -69,11 +69,6 @@ function escapeXml(value) {
     .replaceAll(">", "&gt;")
     .replaceAll('"', "&quot;")
     .replaceAll("'", "&apos;");
-}
-
-function pixelHeart(x, y, size, color) {
-  const blocks = [[1,0],[2,0],[4,0],[5,0],[0,1],[1,1],[2,1],[3,1],[4,1],[5,1],[6,1],[0,2],[1,2],[2,2],[3,2],[4,2],[5,2],[6,2],[1,3],[2,3],[3,3],[4,3],[5,3],[2,4],[3,4],[4,4],[3,5]];
-  return `<g>${blocks.map(([col,row]) => `<rect x="${x + col * size}" y="${y + row * size}" width="${size + .4}" height="${size + .4}" fill="${color}"/>`).join("")}</g>`;
 }
 
 function cardSvg(project, mode) {
@@ -104,12 +99,12 @@ function cardSvg(project, mode) {
     .chip{font:700 11px Verdana,Arial,sans-serif;fill:${p.chipInk}}
     .cta{font:700 10px Verdana,Arial,sans-serif;letter-spacing:1px;fill:${p.ink}}
   </style>
-  <rect x="4" y="4" width="272" height="232" rx="24" fill="${p.panel}" stroke="${p.border}" stroke-width="2"/>
+  <rect x="4" y="4" width="272" height="232" rx="24" fill="${p.panel}" stroke="${p.border}" stroke-width="1.5"/>
   <circle cx="36" cy="37" r="17" fill="${p.purple}"/>
   <circle cx="36" cy="37" r="12" fill="none" stroke="${p.rose}" stroke-opacity=".95" stroke-width="1.5"/>
   <text x="36" y="42" text-anchor="middle" fill="#FFFFFF" font-family="Verdana,Arial,sans-serif" font-size="14" font-weight="700">${project.letter}</text>
-  <text x="62" y="40" class="eyebrow">QUEST BUILD</text>
-  ${pixelHeart(232, 24, 3, p.rose)}
+  <text x="62" y="40" class="eyebrow">FEATURED PROJECT</text>
+  <path d="M226 35h19m-8-8 8 8-8 8" fill="none" stroke="${p.rose}" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="22" y="78" class="name">${escapeXml(project.name)}</text>
   <text x="22" y="103" class="body">${escapeXml(project.description[0])}</text>
   <text x="22" y="123" class="body">${escapeXml(project.description[1])}</text>

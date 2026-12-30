@@ -3,23 +3,23 @@
   <title id="title">SnapSpend · Anushka’s featured build</title>
   <desc id="desc">AI receipt expense tracker with spending insights. Built with React, Firebase, Gemini, Recharts. Click to open the repository.</desc>
   <style>
-    .eyebrow{font:700 10px Verdana,Arial,sans-serif;letter-spacing:1.4px;fill:#766082}
-    .name{font:700 21px Verdana,Arial,sans-serif;fill:#39234F}
-    .body{font:13px Verdana,Arial,sans-serif;fill:#766082}
-    .chip{font:700 11px Verdana,Arial,sans-serif;fill:#512D69}
-    .cta{font:700 10px Verdana,Arial,sans-serif;letter-spacing:1px;fill:#39234F}
+    .eyebrow{font:700 10px Verdana,Arial,sans-serif;letter-spacing:1.4px;fill:#6F687C}
+    .name{font:700 21px Verdana,Arial,sans-serif;fill:#302A3D}
+    .body{font:13px Verdana,Arial,sans-serif;fill:#6F687C}
+    .chip{font:700 11px Verdana,Arial,sans-serif;fill:#453B55}
+    .cta{font:700 10px Verdana,Arial,sans-serif;letter-spacing:1px;fill:#302A3D}
   </style>
-  <rect x="4" y="4" width="272" height="232" rx="24" fill="#FFF9FD" stroke="#DABAE7" stroke-width="2"/>
-  <circle cx="36" cy="37" r="17" fill="#9865DE"/>
-  <circle cx="36" cy="37" r="12" fill="none" stroke="#E94FAE" stroke-opacity=".95" stroke-width="1.5"/>
+  <rect x="4" y="4" width="272" height="232" rx="24" fill="#FFFEFF" stroke="#D8D0E5" stroke-width="1.5"/>
+  <circle cx="36" cy="37" r="17" fill="#8063B8"/>
+  <circle cx="36" cy="37" r="12" fill="none" stroke="#D276A5" stroke-opacity=".95" stroke-width="1.5"/>
   <text x="36" y="42" text-anchor="middle" fill="#FFFFFF" font-family="Verdana,Arial,sans-serif" font-size="14" font-weight="700">S</text>
-  <text x="62" y="40" class="eyebrow">QUEST BUILD</text>
-  <g><rect x="235" y="24" width="3.4" height="3.4" fill="#E94FAE"/><rect x="238" y="24" width="3.4" height="3.4" fill="#E94FAE"/><rect x="244" y="24" width="3.4" height="3.4" fill="#E94FAE"/><rect x="247" y="24" width="3.4" height="3.4" fill="#E94FAE"/><rect x="232" y="27" width="3.4" height="3.4" fill="#E94FAE"/><rect x="235" y="27" width="3.4" height="3.4" fill="#E94FAE"/><rect x="238" y="27" width="3.4" height="3.4" fill="#E94FAE"/><rect x="241" y="27" width="3.4" height="3.4" fill="#E94FAE"/><rect x="244" y="27" width="3.4" height="3.4" fill="#E94FAE"/><rect x="247" y="27" width="3.4" height="3.4" fill="#E94FAE"/><rect x="250" y="27" width="3.4" height="3.4" fill="#E94FAE"/><rect x="232" y="30" width="3.4" height="3.4" fill="#E94FAE"/><rect x="235" y="30" width="3.4" height="3.4" fill="#E94FAE"/><rect x="238" y="30" width="3.4" height="3.4" fill="#E94FAE"/><rect x="241" y="30" width="3.4" height="3.4" fill="#E94FAE"/><rect x="244" y="30" width="3.4" height="3.4" fill="#E94FAE"/><rect x="247" y="30" width="3.4" height="3.4" fill="#E94FAE"/><rect x="250" y="30" width="3.4" height="3.4" fill="#E94FAE"/><rect x="235" y="33" width="3.4" height="3.4" fill="#E94FAE"/><rect x="238" y="33" width="3.4" height="3.4" fill="#E94FAE"/><rect x="241" y="33" width="3.4" height="3.4" fill="#E94FAE"/><rect x="244" y="33" width="3.4" height="3.4" fill="#E94FAE"/><rect x="247" y="33" width="3.4" height="3.4" fill="#E94FAE"/><rect x="238" y="36" width="3.4" height="3.4" fill="#E94FAE"/><rect x="241" y="36" width="3.4" height="3.4" fill="#E94FAE"/><rect x="244" y="36" width="3.4" height="3.4" fill="#E94FAE"/><rect x="241" y="39" width="3.4" height="3.4" fill="#E94FAE"/></g>
+  <text x="62" y="40" class="eyebrow">FEATURED PROJECT</text>
+  <path d="M226 35h19m-8-8 8 8-8 8" fill="none" stroke="#D276A5" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="22" y="78" class="name">SnapSpend</text>
   <text x="22" y="103" class="body">AI receipt expense tracker</text>
   <text x="22" y="123" class="body">with spending insights</text>
-  <rect x="22" y="164" width="112" height="21" rx="10.5" fill="#E4F8FD"/><text x="78" y="178.5" text-anchor="middle" class="chip">React</text><rect x="146" y="164" width="112" height="21" rx="10.5" fill="#F0E1FF"/><text x="202" y="178.5" text-anchor="middle" class="chip">Firebase</text><rect x="22" y="191" width="112" height="21" rx="10.5" fill="#FFF0CF"/><text x="78" y="205.5" text-anchor="middle" class="chip">Gemini</text><rect x="146" y="191" width="112" height="21" rx="10.5" fill="#FFE0F3"/><text x="202" y="205.5" text-anchor="middle" class="chip">Recharts</text>
-  <path d="M22 216h236" stroke="#DABAE7" stroke-width="1"/>
+  <rect x="22" y="164" width="112" height="21" rx="10.5" fill="#E7F2F5"/><text x="78" y="178.5" text-anchor="middle" class="chip">React</text><rect x="146" y="164" width="112" height="21" rx="10.5" fill="#F0ECF8"/><text x="202" y="178.5" text-anchor="middle" class="chip">Firebase</text><rect x="22" y="191" width="112" height="21" rx="10.5" fill="#F7F1E5"/><text x="78" y="205.5" text-anchor="middle" class="chip">Gemini</text><rect x="146" y="191" width="112" height="21" rx="10.5" fill="#F7EAF1"/><text x="202" y="205.5" text-anchor="middle" class="chip">Recharts</text>
+  <path d="M22 216h236" stroke="#D8D0E5" stroke-width="1"/>
   <text x="22" y="229" class="cta">OPEN REPOSITORY</text>
-  <path d="M232 224h22m-7-7 7 7-7 7" fill="none" stroke="#E94FAE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M232 224h22m-7-7 7 7-7 7" fill="none" stroke="#D276A5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

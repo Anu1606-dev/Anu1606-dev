@@ -73,16 +73,16 @@ const topLanguages = [...languageSizes.entries()]
 
 const palettes = {
   light: {
-    background: "#FFF9FD", panel: "#FFF6FC", border: "#DABAE7", ink: "#39234F", muted: "#766082",
-    levels: ["#F7EDF8", "#EBCDE9", "#CF9DE1", "#A774E3", "#EB60B8"],
-    accents: ["#ED5CAF", "#9865DE", "#5AC6D3", "#F0BD5A"],
-    tiles: ["#FFF0F8", "#F0E9FF", "#E8F9FC"],
+    background: "#FFFEFF", panel: "#F8F5FC", border: "#D8D0E5", ink: "#302A3D", muted: "#6F687C",
+    levels: ["#F0EDF4", "#D9CDE7", "#BBA7D2", "#9579B8", "#D778A6"],
+    accents: ["#D276A5", "#8063B8", "#66AEBB", "#DDBB77"],
+    tiles: ["#FAF0F6", "#F2EFF8", "#EEF6F7"],
   },
   dark: {
-    background: "#120C1D", panel: "#1B1429", border: "#815991", ink: "#FFF2FF", muted: "#D7C6E3",
-    levels: ["#25172D", "#58304E", "#884A9C", "#C05FD4", "#FF70C8"],
-    accents: ["#FF76D2", "#BD7CFA", "#75DDE4", "#FFD884"],
-    tiles: ["#3A1B36", "#2D1E44", "#18353D"],
+    background: "#191923", panel: "#20202B", border: "#49465B", ink: "#F7F4FB", muted: "#B9B3C4",
+    levels: ["#292631", "#51425E", "#735B87", "#9E7BB8", "#DE91B8"],
+    accents: ["#E29AC0", "#B89AE2", "#8CCBD2", "#E6C783"],
+    tiles: ["#302833", "#292733", "#222D31"],
   },
 };
 
@@ -91,11 +91,6 @@ const levelIndex = { NONE: 0, FIRST_QUARTILE: 1, SECOND_QUARTILE: 2, THIRD_QUART
 function escapeXml(value) {
   return String(value).replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;")
     .replaceAll('"', "&quot;").replaceAll("'", "&apos;");
-}
-
-function pixelHeart(x, y, scale, color) {
-  const blocks = [[1,0],[2,0],[4,0],[5,0],[0,1],[1,1],[2,1],[3,1],[4,1],[5,1],[6,1],[0,2],[1,2],[2,2],[3,2],[4,2],[5,2],[6,2],[1,3],[2,3],[3,3],[4,3],[5,3],[2,4],[3,4],[4,4],[3,5]];
-  return `<g>${blocks.map(([col,row]) => `<rect x="${x + col * scale}" y="${y + row * scale}" width="${scale + .4}" height="${scale + .4}" fill="${color}"/>`).join("")}</g>`;
 }
 
 function panelStart(width, height, title, mode, description) {
@@ -131,9 +126,9 @@ function statsSvg(mode) {
       <path d="M${x + 15} 151h${Math.min(128, Math.max(36, String(value).length * 19))}" stroke="${p.accents[index]}" stroke-width="3" stroke-linecap="round" opacity=".8"/>`;
   }).join("");
   const description = `Live GitHub statistics for ${username}: ${contributions.totalCommitContributions ?? 0} commits and ${contributions.totalPullRequestContributions ?? 0} pull requests in the last year, and ${totalStars} stars across public non-fork repositories.`;
-  return `${panelStart(560, 218, "PLAYER STATS · LIVE", mode, description)}
+  return `${panelStart(560, 218, "GITHUB STATS", mode, description)}
     <text x="538" y="33" text-anchor="end" class="small">SYNCED FROM GITHUB</text>${tiles}
-    <text x="24" y="199" class="small">Activity run: last 12 months · stars across public projects</text>${pixelHeart(518, 184, 3, p.accents[2])}</svg>`;
+    <text x="24" y="199" class="small">Last 12 months · stars across public repositories</text></svg>`;
 }
 
 function languagesSvg(mode) {
@@ -159,17 +154,9 @@ function languagesSvg(mode) {
     ? `<rect x="${x0}" y="${barY}" width="${barWidth}" height="${barHeight}" rx="8.5" fill="${p.levels[0]}"/><clipPath id="mix-${mode}"><rect x="${x0}" y="${barY}" width="${barWidth}" height="${barHeight}" rx="8.5"/></clipPath><g clip-path="url(#mix-${mode})">${segments}</g>${legend}`
     : `<text x="30" y="98" class="label">No public repository language data is available yet.</text>`;
   const languageText = topLanguages.map((language) => `${language.name} ${Math.round(language.percent)} percent`).join(", ");
-  return `${panelStart(1120, 164, "SKILL TREE · LANGUAGE MIX", mode, `Language share across ${username}'s public non-fork repositories by source-code bytes: ${languageText}.`)}
+  return `${panelStart(1120, 164, "LANGUAGES · PUBLIC REPOSITORIES", mode, `Language share across ${username}'s public non-fork repositories by source-code bytes: ${languageText}.`)}
     <text x="1090" y="33" text-anchor="end" class="small">PUBLIC REPOSITORIES · SOURCE BYTES</text>${body}
-    <text x="30" y="151" class="small">Current build kit · React · TypeScript · Node.js · FastAPI · cloud and AI tooling</text></svg>`;
-}
-
-function pixelBot(x, y, p) {
-  const cells = ["00111100","01111110","11011011","11111111","10111101","10100101","01011010","00100100"];
-  return `<g>${cells.flatMap((row, r) => [...row].flatMap((bit, c) => bit === "1"
-    ? [`<rect x="${x + c * 8}" y="${y + r * 8}" width="7" height="7" fill="${(r + c) % 4 === 0 ? p.accents[2] : p.accents[0]}"/>`]
-    : [])).join("")}</g>
-    <path d="M${x + 24} ${y - 9}v8m-4-8h8" stroke="${p.accents[3]}" stroke-width="2"/>`;
+    <text x="30" y="151" class="small">Core tools · React · TypeScript · Node.js · FastAPI · cloud and AI tooling</text></svg>`;
 }
 
 function contributionsSvg(mode) {
@@ -201,16 +188,16 @@ function contributionsSvg(mode) {
 
   const weekdays = [["S",0],["M",1],["W",3],["F",5],["S",6]]
     .map(([label, row]) => `<text x="20" y="${gridY + row * step + 10}" class="small">${label}</text>`).join("");
-  const levelNames = ["IDLE", "WARM UP", "ACTIVE", "COMBO", "HIGH SCORE"];
+  const levelNames = ["NONE", "LOW", "MODERATE", "HIGH", "VERY HIGH"];
   const legend = levelNames.map((name, index) => {
     const x = 29 + index * 132;
     return `<rect x="${x}" y="222" width="11" height="11" rx="3" fill="${p.levels[index]}" stroke="${p.border}" stroke-width=".5"/><text x="${x + 18}" y="232" class="legend">${name}</text>`;
   }).join("");
-  const description = `Live GitHub contribution game board for ${username}: ${calendar.totalContributions} contributions in the last year. Cell colors track GitHub contribution levels.`;
-  return `${panelStart(1120, 264, "CONTRIBUTION QUEST · COMMIT GRID", mode, description)}
+  const description = `Live GitHub contribution history for ${username}: ${calendar.totalContributions} contributions in the last year. Cell colors show daily activity levels.`;
+  return `${panelStart(1120, 264, "CONTRIBUTION ACTIVITY", mode, description)}
     <text x="1090" y="33" text-anchor="end" class="small">${calendar.totalContributions.toLocaleString("en-US")} CONTRIBUTIONS · LAST YEAR</text>
-    ${weekdays}${monthLabels.join("")}${squares.join("")}${pixelBot(1036, 112, p)}${legend}
-    <text x="1090" y="249" text-anchor="end" class="small">ONE COMMIT AT A TIME · KEEP THE RUN GOING</text></svg>`;
+    ${weekdays}${monthLabels.join("")}${squares.join("")}${legend}
+    <text x="1090" y="249" text-anchor="end" class="small">DAILY ACTIVITY · PAST 12 MONTHS</text></svg>`;
 }
 
 const { mkdir, writeFile } = await import("node:fs/promises");
