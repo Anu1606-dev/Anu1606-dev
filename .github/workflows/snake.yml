@@ -16,6 +16,15 @@ jobs:
     timeout-minutes: 5
 
     steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+
+      - name: Generate live light and dark contribution calendars
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USER: ${{ github.repository_owner }}
+        run: node .github/scripts/generate-contribution-calendar.mjs
+
       - name: Generate animated contribution snake
         uses: Platane/snk/svg-only@v3
         with:
