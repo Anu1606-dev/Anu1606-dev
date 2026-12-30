@@ -76,9 +76,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Anu1606-dev&show_icons=true&hide_border=true&theme=github_dark&include_all_commits=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Anu1606-dev&show_icons=true&hide_border=true&theme=default&include_all_commits=true" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=Anu1606-dev&show_icons=true&hide_border=true&theme=default&include_all_commits=true" alt="Live GitHub stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Anu1606-dev&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Anu1606-dev&theme=default" />
+    <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Anu1606-dev&theme=default" alt="Live GitHub stats" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Anu1606-dev&hide_border=true&theme=github-dark-blue" />
