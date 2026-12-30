@@ -1,55 +1,96 @@
 <div align="center">
 
+<img src="./assets/blue-gadget-header.svg" width="100%" alt="Original blue gadget-world header" />
+
+# Hi, I’m Anushka Sarkar 💙
+
+### Full-Stack Developer · Cloud + AI · Automation
+
+<em>Dream big. Code consistently. Build cool things. ✦</em>
+
+<p>
+  <a href="https://github.com/Anu1606-dev"><img src="https://img.shields.io/badge/GitHub-Anu1606--dev-07569B?style=for-the-badge&logo=github&logoColor=white&labelColor=168DE2" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/anushka-sarkar-07b2502b9/"><img src="https://img.shields.io/badge/LinkedIn-Anushka%20Sarkar-07569B?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=E9DFFF" alt="LinkedIn" /></a>
+  <a href="mailto:sarkaranushka614@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-07569B?style=for-the-badge&logo=gmail&logoColor=white&labelColor=FFE58A" alt="Email" /></a>
+  <a href="https://anu-devfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Explore%20my%20work-FFFFFF?style=for-the-badge&logo=vercel&logoColor=07569B&labelColor=DDF2FF" alt="Portfolio" /></a>
+</p>
+
+</div>
+
 <table cellpadding="0" cellspacing="0" style="border-collapse:separate; border-spacing:12px;">
 <tr>
-<td valign="middle" width="68%" style="border:1px solid #354675; border-radius:28px; background-color:#0F1832; padding:24px;">
+<td valign="top" width="68%" style="border:1px solid #168DE2; border-radius:24px; background-color:#DDF2FF; padding:20px;">
 
-# Hi, I'm Anushka <span title="heart">♡</span>
+## ✦ A quick hello
 
-### Full-Stack Developer · AI builder · cloud-curious ☁️
+I’m a **B.Tech Information Technology graduate from Guru Nanak Institute of Technology, Kolkata**, interested in full-stack development, cloud engineering, applied AI, and automation.
 
-I turn ideas into practical products — from full-stack developer platforms to AI-powered tools that make code, money, and movies a little easier to navigate.
-
-<em>good code, better days ♡</em>
+I enjoy turning practical ideas into useful software — from developer tools and incident intelligence to expense trackers and movie discovery apps.
 
 </td>
-<td align="center" width="32%" style="border:1px solid #354675; border-radius:28px; background-color:#151C3B; padding:24px;">
+<td align="center" width="32%" style="border:1px solid #168DE2; border-radius:24px; background-color:#E9DFFF; padding:14px;">
 
-<img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="150" alt="A cat typing on a laptop" />
+<sub>tiny steps, useful tools,<br />big blue-sky ideas ✦</sub>
 
-<sub>coffee + code = happiness</sub>
+<br /><br />
+
+🔵 · ⭐ · 🛠️
 
 </td>
 </tr>
 </table>
 
-<p>
-  <a href="https://github.com/Anu1606-dev"><img src="https://img.shields.io/badge/GitHub-@Anu1606--dev-0B1020?style=for-the-badge&logo=github&logoColor=white&labelColor=FF5DB1" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/anushka-sarkar-07b2502b9/"><img src="https://img.shields.io/badge/LinkedIn-Anushka%20Sarkar-0B1020?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=B18CFF" alt="LinkedIn" /></a>
-  <a href="https://x.com/Anu35473"><img src="https://img.shields.io/badge/X-@Anu35473-0B1020?style=for-the-badge&logo=x&logoColor=white&labelColor=5CE1E6" alt="X" /></a>
-</p>
+## 🧰 Gadget collection · tech stack
 
-<p><em>build → ship → repeat ✨</em></p>
+<table cellpadding="0" cellspacing="0" style="border-collapse:separate; border-spacing:12px;">
+<tr>
+<td valign="top" width="50%" style="border:1px solid #168DE2; border-radius:24px; background-color:#F7FCFF; padding:20px;">
 
-</div>
+**Programming languages**
 
-<br />
+<img src="https://skillicons.dev/icons?i=js,ts,python,java,cpp" alt="JavaScript, TypeScript, Python, Java, C++" />
 
-<!-- ========================================================= -->
-<!--                  CONTRIBUTION ANALYTICS                   -->
-<!-- ========================================================= -->
+`SQL`
 
-## 📈 Contribution analytics
+**Frontend gadgets**
+
+<img src="https://skillicons.dev/icons?i=react,html,css,tailwind,redux,vite" alt="React, HTML, CSS, Tailwind CSS, Redux Toolkit, Vite" />
+
+</td>
+<td valign="top" width="50%" style="border:1px solid #168DE2; border-radius:24px; background-color:#F4EEFF; padding:20px;">
+
+**Backend & data systems**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,firebase,postgres" alt="Node.js, Express, FastAPI, MongoDB, Firebase, PostgreSQL" />
+
+`MongoDB Atlas` · `Cloud Firestore` · `MongoDB Atlas Vector Search` · `REST APIs`
+
+**AI, cloud & DevOps**
+
+<img src="https://skillicons.dev/icons?i=aws,docker,linux,githubactions,prometheus,grafana" alt="AWS, Docker, Linux, GitHub Actions, Prometheus, Grafana" />
+
+`Gemini API` · `RAG` · `FastEmbed` · `Vector Search` · `Nginx`
+
+</td>
+</tr>
+<tr>
+<td colspan="2" style="border:1px solid #168DE2; border-radius:20px; background-color:#FFF9D9; padding:16px;">
+
+**Workflow tools** · `Git` · `GitHub` · `Postman` · `VS Code` · `Figma` · `Canva` · `BullMQ` · `Redis` · `PM2`
+
+</td>
+</tr>
+</table>
+
+## 📅 Contribution calendar
 
 <p align="center">
   <a href="https://github.com/Anu1606-dev">
-    <img src="https://fabianocouto-activity-graph.vercel.app/graph/?username=Anu1606-dev&theme=react-dark&hide_border=true&bg_color=0B1020&color=F7EEFF&line=FF5DB1&point=5CE1E6&area=true&area_color=B18CFF&radius=24&custom_title=Contribution%20Analytics" width="98%" alt="Live contribution analytics graph" />
+    <img src="https://ghchart.rshah.org/168DE2/Anu1606-dev" width="96%" alt="Anu1606-dev GitHub contribution calendar" />
   </a>
 </p>
 
-<!-- ========================================================= -->
-<!--                  CONTRIBUTION ACTIVITY                   -->
-<!-- ========================================================= -->
+<p align="center"><sub><a href="https://github.com/Anu1606-dev">Open my GitHub profile to explore the live contribution calendar ↗</a></sub></p>
 
 ## 🐍 Contribution activity
 
@@ -65,153 +106,124 @@ I turn ideas into practical products — from full-stack developer platforms to 
 
 </div>
 
-## 🎯 Currently building
-
-<table cellpadding="0" cellspacing="0" style="border-collapse:separate; border-spacing:12px;">
-<tr>
-<td valign="top" width="22%" align="center" style="border:1px solid #354675; border-radius:24px; background-color:#111B3A; padding:20px;">
-
-<a href="https://github.com/Anu1606-dev/CodeAtlas"><img src="https://skillicons.dev/icons?i=react,ts,mongodb,redis" width="170" alt="CodeAtlas technology stack" /></a>
-
-<br /><br />
-
-<a href="https://code-atlas-blue.vercel.app/chat"><strong>Try CodeAtlas ↗</strong></a>
-
-</td>
-<td valign="top" width="78%" style="border:1px solid #354675; border-radius:24px; background-color:#111B3A; padding:20px;">
-
-### <a href="https://github.com/Anu1606-dev/CodeAtlas">CodeAtlas</a>
-
-An AI-powered codebase explorer that connects GitHub repositories, indexes code with embeddings, and lets developers ask natural-language questions with grounded answers and real file/line citations.
-
-What makes it fun: structure-aware chunking, Gemini embeddings, MongoDB Atlas Vector Search, GitHub OAuth, a BullMQ/Redis re-indexing queue, and a 3D dependency graph — all built around one rule: answers should trace back to retrievable code.
-
-`React` `TypeScript` `Node.js` `Express` `MongoDB Atlas` `Gemini` `Redis` `BullMQ` `GitHub OAuth`
-
-</td>
-</tr>
-</table>
-
-## ⭐ Featured projects
-
-<table cellpadding="0" cellspacing="0" style="border-collapse:separate; border-spacing:12px;">
-<tr>
-<td valign="top" width="50%" style="border:1px solid #354675; border-radius:24px; background-color:#111B3A; padding:20px;">
-
-### 💞 <a href="https://github.com/Anu1606-dev/DevTinder-Frontend">DevTinder</a>
-
-The frontend for a full-stack developer networking platform: discover people by skills, connect, chat in real time, and explore GitHub-verified profiles.
-
-<a href="https://github.com/Anu1606-dev/DevTinder-Backend">Backend ↗</a> · <a href="https://github.com/Anu1606-dev/DevTinder-Frontend">Frontend ↗</a>
-
-`React` `Vite` `Redux Toolkit` `Tailwind` `Socket.io` `Node.js` `MongoDB`
-
-</td>
-<td valign="top" width="50%" style="border:1px solid #354675; border-radius:24px; background-color:#151C3B; padding:20px;">
-
-### 📸 <a href="https://github.com/Anu1606-dev/SnapSpend">SnapSpend</a>
-
-An AI expense tracker that turns receipt photos into structured expenses, answers questions about real Firestore data, and keeps budgeting human-friendly.
-
-`React 19` `Vite` `Redux Toolkit` `Firebase` `Gemini Vision` `Recharts`
-
-</td>
-</tr>
-<tr>
-<td valign="top" width="50%" style="border:1px solid #354675; border-radius:24px; background-color:#151C3B; padding:20px;">
-
-### 🎬 <a href="https://github.com/Anu1606-dev/NetflixGPT">NetflixGPT</a>
-
-A Netflix-inspired movie discovery app with streamed Gemini recommendations, function calling, multimodal image search, TMDB data, and real-time Firestore-backed lists.
-
-`React` `TypeScript` `Redux Toolkit` `Firebase` `Gemini` `TMDB` `Jest`
-
-</td>
-<td valign="top" width="50%" style="border:1px solid #354675; border-radius:24px; background-color:#111B3A; padding:20px;">
-
-### 🛠️ <a href="https://github.com/Anu1606-dev/CodeAtlas">CodeAtlas</a>
-
-The project I’m pushing deepest right now: a RAG assistant for real repositories, with evaluation harnesses, citations, semantic search, and background re-indexing.
-
-<a href="https://code-atlas-blue.vercel.app/chat">Live demo ↗</a>
-
-`React` `TypeScript` `Gemini` `MongoDB Atlas` `Redis`
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-<a href="https://github.com/Anu1606-dev?tab=repositories"><img src="https://img.shields.io/badge/View%20all%20repositories-FF5DB1?style=for-the-badge&logo=github&logoColor=0B1020&labelColor=FF5DB1" alt="View all repositories" /></a>
-
-</div>
-
-## 🧩 Tech stack
-
-<table cellpadding="0" cellspacing="0" style="border-collapse:separate; border-spacing:12px;">
-<tr>
-<td valign="top" width="50%" style="border:1px solid #354675; border-radius:24px; background-color:#111B3A; padding:20px;">
-
-**Frontend**
-
-<img src="https://skillicons.dev/icons?i=react,ts,js,vite,tailwind,redux" alt="React, TypeScript, JavaScript, Vite, Tailwind CSS, Redux" />
-
-`Next.js` · `React Router` · `daisyUI` · `Axios`
-
-**Backend & realtime**
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,java,nginx" alt="Node.js, Express, Java, Nginx" />
-
-`REST APIs` · `Socket.io` · `JWT` · `GitHub OAuth`
-
-</td>
-<td valign="top" width="50%" style="border:1px solid #354675; border-radius:24px; background-color:#151C3B; padding:20px;">
-
-**Data, cloud & deployment**
-
-<img src="https://skillicons.dev/icons?i=mongodb,firebase,aws,docker" alt="MongoDB, Firebase, AWS, Docker" />
-
-`MongoDB Atlas Vector Search` · `PostgreSQL` · `Redis` · `BullMQ` · `PM2`
-
-**AI & developer tools**
-
-<img src="https://skillicons.dev/icons?i=github,postman,figma,vscode,redis" alt="GitHub, Postman, Figma, VS Code, Redis" />
-
-`Google Gemini` · `TMDB API` · `GitHub Actions` · `Firebase Hosting`
-
-</td>
-</tr>
-</table>
-
-<!-- ========================================================= -->
-<!--               GITHUB ENGINEERING STATS                    -->
-<!-- ========================================================= -->
-
 ## 📊 GitHub engineering stats
 
 <p align="center">
-
-<a href="https://github.com/Anu1606-dev">
-  <img src="https://streak-stats.demolab.com/?user=Anu1606-dev&theme=dark&background=0B1020&border=354675&ring=FF5DB1&fire=5CE1E6&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFB3D9&sideLabels=B18CFF&dates=9DB4D6&mode=daily&locale=en&card_width=495&border_radius=24" width="49%" alt="Animated GitHub engineering streak" />
-</a>
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Anu1606-dev&layout=compact&card_width=420&theme=dark&hide_border=false&border_color=354675&title_color=FF5DB1&text_color=E8DFFF&bg_color=111B3A&custom_title=Technology%20Footprint" width="49%" alt="Live technology footprint" />
-
+  <a href="https://github.com/Anu1606-dev">
+    <img src="https://streak-stats.demolab.com/?user=Anu1606-dev&theme=dark&background=07569B&border=DDF2FF&ring=FFE58A&fire=EF4444&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFE58A&sideLabels=DDF2FF&dates=DDF2FF&mode=daily&locale=en&card_width=495&border_radius=24" width="49%" alt="GitHub contribution streak" />
+  </a>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Anu1606-dev&layout=compact&card_width=420&theme=dark&hide_border=false&border_color=168DE2&title_color=FFE58A&text_color=FFFFFF&bg_color=07569B&custom_title=Technology%20Footprint" width="49%" alt="Live technology footprint" />
 </p>
 
-## 🌱 Currently learning
+<p align="center">
+  <a href="https://github.com/Anu1606-dev">
+    <img src="https://fabianocouto-activity-graph.vercel.app/graph/?username=Anu1606-dev&theme=react-dark&hide_border=true&bg_color=07569B&color=FFFFFF&line=FFE58A&point=EF4444&area=true&area_color=168DE2&radius=24&custom_title=Contribution%20Analytics" width="98%" alt="Live contribution analytics graph" />
+  </a>
+</p>
 
-<table cellpadding="0" cellspacing="0" style="border-collapse:separate; border-spacing:10px;">
+## 🚀 Completed engineering builds
+
+<table cellpadding="0" cellspacing="0" style="border-collapse:separate; border-spacing:12px;">
 <tr>
-<td style="border:1px solid #354675; border-radius:18px; background-color:#111B3A; padding:14px;">☑️ TypeScript depth</td>
-<td style="border:1px solid #354675; border-radius:18px; background-color:#151C3B; padding:14px;">☑️ Cloud & DevOps</td>
-<td style="border:1px solid #354675; border-radius:18px; background-color:#111B3A; padding:14px;">☑️ Backend architecture</td>
-<td style="border:1px solid #354675; border-radius:18px; background-color:#151C3B; padding:14px;">☑️ RAG evaluation</td>
-<td style="border:1px solid #354675; border-radius:18px; background-color:#111B3A; padding:14px;">☑️ AI application engineering</td>
+<td valign="top" width="50%" style="border:1px solid #168DE2; border-radius:24px; background-color:#DDF2FF; padding:20px;">
+
+### 🛰️ <a href="https://github.com/Anu1606-dev/Nexora">Nexora</a>
+
+<strong>COMPLETED · DEPLOYED</strong>
+
+Cloud + AI Incident Intelligence platform combining monitoring signals, incident context retrieval, and AI-generated investigation insights.
+
+`React` `Node.js` `Express` `FastAPI` `Gemini` `FastEmbed` `Prometheus` `Grafana` `Docker`
+
+<a href="https://nexora-28s.pages.dev/">Live demo ↗</a> · <a href="https://github.com/Anu1606-dev/Nexora">Repository ↗</a>
+
+</td>
+<td valign="top" width="50%" style="border:1px solid #168DE2; border-radius:24px; background-color:#E9DFFF; padding:20px;">
+
+### 🧭 <a href="https://github.com/Anu1606-dev/CodeAtlas">CodeAtlas</a>
+
+<strong>COMPLETED · DEPLOYED</strong>
+
+AI-powered GitHub codebase assistant using RAG and MongoDB Atlas Vector Search to provide context-aware answers with source references.
+
+`React` `TypeScript` `Node.js` `Express` `MongoDB Atlas` `Gemini` `Redis` `BullMQ`
+
+<a href="https://code-atlas-blue.vercel.app/chat">Live demo ↗</a> · <a href="https://github.com/Anu1606-dev/CodeAtlas">Repository ↗</a>
+
+</td>
+</tr>
+<tr>
+<td valign="top" width="50%" style="border:1px solid #168DE2; border-radius:24px; background-color:#F7FCFF; padding:20px;">
+
+### 💞 <a href="https://github.com/Anu1606-dev/DevTinder-Frontend">DevTinder</a>
+
+<strong>DEPLOYED · FULL-STACK BUILD</strong>
+
+Developer networking platform with skill-based discovery, connections, real-time chat, and authentication.
+
+`React` `Redux Toolkit` `Tailwind` `Socket.io` `Node.js` `Express` `MongoDB` `AWS SES`
+
+<a href="http://3.26.26.82/">Live demo ↗</a> · <a href="https://github.com/Anu1606-dev/DevTinder-Frontend">Frontend ↗</a> · <a href="https://github.com/Anu1606-dev/DevTinder-Backend">Backend ↗</a>
+
+</td>
+<td valign="top" width="50%" style="border:1px solid #168DE2; border-radius:24px; background-color:#FFF9D9; padding:20px;">
+
+### 📸 <a href="https://github.com/Anu1606-dev/SnapSpend">SnapSpend</a>
+
+<strong>COMPLETED · DEPLOYED</strong>
+
+AI-powered expense tracker with receipt image extraction and natural-language conversations about spending data.
+
+`React` `Redux Toolkit` `Firebase` `Gemini` `Cloud Firestore` `Recharts`
+
+<a href="https://snapspend-71ef5.web.app/">Live demo ↗</a> · <a href="https://github.com/Anu1606-dev/SnapSpend">Repository ↗</a>
+
+</td>
 </tr>
 </table>
 
+### More builds
+
+<a href="https://github.com/Anu1606-dev/NetflixGPT">🎬 NetflixGPT</a> ·
+<a href="https://github.com/Anu1606-dev/VitalMove">🩺 VitalMove</a> ·
+<a href="https://github.com/Anu1606-dev/buymore-commerce-dashboard">🛍️ BuyMore Commerce Dashboard</a> ·
+<a href="https://github.com/Anu1606-dev/cloud-devops-ai-labs">☁️ Cloud + DevOps AI Labs</a>
+
+## 🐱 The developer survival corner
+
+<table cellpadding="0" cellspacing="0" style="border-collapse:separate; border-spacing:12px;">
+<tr>
+<td valign="middle" width="58%" style="border:1px solid #168DE2; border-radius:24px; background-color:#E9DFFF; padding:18px;">
+
+> **One more commit and then I’ll sleep.**
+>
+> Debug. Cry. Fix. Repeat. 💙
+>
+> Deployment successful? Tiny victory dance. ✦
+
+</td>
+<td align="center" width="42%" style="border:1px solid #168DE2; border-radius:24px; background-color:#DDF2FF; padding:10px;">
+
+<img src="./assets/developer-cat-corner.svg" width="100%" alt="Original developer cat debugging beside a laptop" />
+
+</td>
+</tr>
+</table>
+
+## 🌱 Currently learning
+
+`TypeScript depth` · `Cloud & DevOps` · `Backend architecture` · `RAG evaluation` · `AI application engineering`
+
+## 💌 Let’s connect
+
 <div align="center">
+
+<a href="https://github.com/Anu1606-dev"><img src="https://img.shields.io/badge/GitHub-Anu1606--dev-07569B?style=for-the-badge&logo=github&logoColor=white&labelColor=168DE2" alt="GitHub" /></a>
+<a href="https://linkedin.com/in/anushka-sarkar-07b2502b9"><img src="https://img.shields.io/badge/LinkedIn-Anushka%20Sarkar-07569B?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=E9DFFF" alt="LinkedIn" /></a>
+<a href="mailto:sarkaranushka614@gmail.com"><img src="https://img.shields.io/badge/Email-sarkaranushka614%40gmail.com-07569B?style=for-the-badge&logo=gmail&logoColor=white&labelColor=FFE58A" alt="Email" /></a>
+<a href="https://anu-devfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-anu--devfolio-FFFFFF?style=for-the-badge&logo=vercel&logoColor=07569B&labelColor=DDF2FF" alt="Portfolio" /></a>
+
+<br /><br />
 
 <sub>thanks for visiting · making my dreams a commit at a time ✨</sub>
 
