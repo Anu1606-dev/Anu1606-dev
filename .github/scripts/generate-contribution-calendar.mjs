@@ -55,7 +55,7 @@ const palettes = {
     border: "#B8DDF4",
     ink: "#07569B",
     muted: "#50799A",
-    levels: ["#EAF4FA", "#C8E7F8", "#8BCDF0", "#49B8F0", "#168DE2"],
+    levels: ["#EAF4FA", "#B8E4FF", "#74C9F4", "#168DE2", "#07569B"],
   },
   dark: {
     background: "#081727",
@@ -63,7 +63,7 @@ const palettes = {
     border: "#24547A",
     ink: "#F3FAFF",
     muted: "#A9D4EE",
-    levels: ["#172C40", "#10456D", "#0D6096", "#168DE2", "#63DAFF"],
+    levels: ["#172C40", "#245B82", "#137FB8", "#1DADFC", "#A6E7FF"],
   },
 };
 

@@ -18,34 +18,44 @@
 
 ## 🧰 Featured builds
 
-<table>
-  <tr>
-    <td width="25%" valign="top">
-      <a href="https://github.com/Anu1606-dev/Nexora"><strong>☁️ Nexora</strong></a><br />
-      <sub>Cloud + AI incident intelligence with monitoring and investigation insights.</sub><br /><br />
-      <code>React</code> <code>FastAPI</code> <code>Gemini</code> <code>Grafana</code><br /><br />
-      <a href="https://nexora-28s.pages.dev/">Live demo ↗</a>
-    </td>
-    <td width="25%" valign="top">
-      <a href="https://github.com/Anu1606-dev/CodeAtlas"><strong>🧭 CodeAtlas</strong></a><br />
-      <sub>A GitHub codebase assistant with grounded answers and source references.</sub><br /><br />
-      <code>TypeScript</code> <code>React</code> <code>MongoDB</code> <code>RAG</code><br /><br />
-      <a href="https://code-atlas-blue.vercel.app/chat">Live demo ↗</a>
-    </td>
-    <td width="25%" valign="top">
-      <a href="https://github.com/Anu1606-dev/DevTinder-Frontend"><strong>💞 DevTinder</strong></a><br />
-      <sub>Developer networking with skill discovery, connections, and real-time chat.</sub><br /><br />
-      <code>React</code> <code>Redux</code> <code>Socket.io</code> <code>AWS</code><br /><br />
-      <a href="http://3.26.26.82/">Live demo ↗</a> · <a href="https://github.com/Anu1606-dev/DevTinder-Backend">API ↗</a>
-    </td>
-    <td width="25%" valign="top">
-      <a href="https://github.com/Anu1606-dev/SnapSpend"><strong>📸 SnapSpend</strong></a><br />
-      <sub>Expense tracking with receipt extraction and natural-language insights.</sub><br /><br />
-      <code>React</code> <code>Firebase</code> <code>Gemini</code> <code>Recharts</code><br /><br />
-      <a href="https://snapspend-71ef5.web.app/">Live demo ↗</a>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <a href="https://github.com/Anu1606-dev/Nexora">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/project-nexora-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/project-nexora-light.svg" />
+      <img src="./assets/project-nexora-light.svg" width="24%" alt="Nexora · cloud and AI incident intelligence · React, FastAPI, Gemini, Grafana · open repository" />
+    </picture>
+  </a>
+  <a href="https://github.com/Anu1606-dev/CodeAtlas">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/project-codeatlas-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/project-codeatlas-light.svg" />
+      <img src="./assets/project-codeatlas-light.svg" width="24%" alt="CodeAtlas · grounded RAG codebase assistant · React, TypeScript, MongoDB, BullMQ · open repository" />
+    </picture>
+  </a>
+  <a href="https://github.com/Anu1606-dev/DevTinder-Frontend">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/project-devtinder-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/project-devtinder-light.svg" />
+      <img src="./assets/project-devtinder-light.svg" width="24%" alt="DevTinder · developer networking and real-time chat · React, Redux, Socket.io, AWS SES · open repository" />
+    </picture>
+  </a>
+  <a href="https://github.com/Anu1606-dev/SnapSpend">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/project-snapspend-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/project-snapspend-light.svg" />
+      <img src="./assets/project-snapspend-light.svg" width="24%" alt="SnapSpend · AI receipt expense tracker · React, Firebase, Gemini, Recharts · open repository" />
+    </picture>
+  </a>
+</div>
+
+<p align="center"><sub>
+  Live demos: <a href="https://nexora-28s.pages.dev/">Nexora</a> ·
+  <a href="https://code-atlas-blue.vercel.app/chat">CodeAtlas</a> ·
+  <a href="http://3.26.26.82/">DevTinder</a> ·
+  <a href="https://snapspend-71ef5.web.app/">SnapSpend</a> ·
+  <a href="https://github.com/Anu1606-dev/DevTinder-Backend">DevTinder API</a>
+</sub></p>
 
 <p align="center"><sub>
   More projects: <a href="https://github.com/Anu1606-dev/NetflixGPT">NetflixGPT</a> ·
@@ -89,11 +99,11 @@
 
 ## 🧪 Top gadgets & skills
 
-| ⚛️ Full-stack | ☁️ Cloud + DevOps | 🧠 Applied AI | 📡 Observability |
-|:--|:--|:--|:--|
-| React · TypeScript · Node.js · Express · REST | AWS · Docker · Linux · GitHub Actions · Nginx | Gemini · RAG · FastEmbed · Vector Search | Prometheus · Grafana · incident intelligence |
-
-<p align="center"><sub>Currently learning: TypeScript depth · cloud architecture · backend systems · RAG evaluation · AI application engineering</sub></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/skills-panel-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/skills-panel-light.svg" />
+  <img src="./assets/skills-panel-light.svg" width="100%" alt="Anushka’s stack: React, TypeScript, Vite, Tailwind CSS, Redux; Node.js, Express, FastAPI, Socket.io, REST APIs; MongoDB, Firebase, PostgreSQL, AWS, Docker; Gemini, RAG, FastEmbed, Prometheus, Grafana. Currently learning cloud architecture, backend systems, RAG evaluation, and AI application engineering." />
+</picture>
 
 ## 💌 Say hello
 
