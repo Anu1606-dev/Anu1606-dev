@@ -19,7 +19,7 @@ jobs:
       - name: Check out profile repository
         uses: actions/checkout@v4
 
-      - name: Generate live sunflower GitHub widgets
+      - name: Generate live arcade profile widgets
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USER: ${{ github.repository_owner }}
@@ -30,8 +30,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=%23D9901D&color_dots=%23F5F0DB,%23E9DEAC,%23F4D367,%23E6AD32,%236F984B
-            dist/github-contribution-grid-snake-dark.svg?color_snake=%23FFE27A&color_dots=%23222A1F,%23615020,%23A87922,%23E4AF35,%2391AD56
+            dist/github-contribution-grid-snake.svg?color_snake=%23302B54&color_dots=%23EEEAF8,%23CFC4FF,%239C86FD,%236BBDF0,%23EC62BD
+            dist/github-contribution-grid-snake-dark.svg?color_snake=%234AE8FF&color_dots=%2315192C,%23303D63,%234A8CDD,%23AB61FF,%23F34BAA
 
       - name: Publish generated animation
         uses: crazy-max/ghaction-github-pages@v3.1.0

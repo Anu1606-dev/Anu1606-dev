@@ -33,26 +33,30 @@ const projects = [
 
 const palettes = {
   light: {
-    panel: "#FFFCF3",
-    border: "#E6D29B",
-    ink: "#67451F",
-    muted: "#8B7049",
-    blue: "#FFF0BE",
-    lilac: "#F2E7C8",
-    yellow: "#F7D86B",
-    pink: "#E4EBCF",
-    chipInk: "#5F451F",
+    panel: "#FCFBFF",
+    border: "#B9A8F2",
+    ink: "#2D214F",
+    muted: "#62597C",
+    blue: "#DDF5FF",
+    lilac: "#E9E0FF",
+    yellow: "#FFF0C5",
+    pink: "#FFE0F3",
+    chipInk: "#3D2D66",
+    purple: "#8055E8",
+    cyan: "#19AFCB",
   },
   dark: {
-    panel: "#1B241A",
-    border: "#756331",
-    ink: "#FFF0B5",
-    muted: "#D3BF82",
-    blue: "#4C4526",
-    lilac: "#493C2A",
-    yellow: "#594617",
-    pink: "#38432B",
-    chipInk: "#FFECC0",
+    panel: "#13172A",
+    border: "#6551A6",
+    ink: "#F5EDFF",
+    muted: "#C5B9E2",
+    blue: "#172D4A",
+    lilac: "#302148",
+    yellow: "#413516",
+    pink: "#3D1B38",
+    chipInk: "#EEE3FF",
+    purple: "#AB78FF",
+    cyan: "#4AE8FF",
   },
 };
 
@@ -65,13 +69,9 @@ function escapeXml(value) {
     .replaceAll("'", "&apos;");
 }
 
-function flower(cx, cy, size, p, count = 10) {
-  const petals = [];
-  for (let index = 0; index < count; index += 1) {
-    const angle = (360 / count) * index;
-    petals.push(`<ellipse cx="${cx}" cy="${cy - size * 0.7}" rx="${size * 0.2}" ry="${size * 0.42}" transform="rotate(${angle} ${cx} ${cy})" fill="${index % 3 === 0 ? "#FFE27A" : "#EAB43C"}" stroke="${p.border}" stroke-width=".5"/>`);
-  }
-  return `<g>${petals.join("")}<circle cx="${cx}" cy="${cy}" r="${size * 0.34}" fill="#805027" stroke="#B47725" stroke-width=".8"/></g>`;
+function pixelHeart(x, y, size, color) {
+  const blocks = [[1,0],[2,0],[4,0],[5,0],[0,1],[1,1],[2,1],[3,1],[4,1],[5,1],[6,1],[0,2],[1,2],[2,2],[3,2],[4,2],[5,2],[6,2],[1,3],[2,3],[3,3],[4,3],[5,3],[2,4],[3,4],[4,4],[3,5]];
+  return `<g>${blocks.map(([col,row]) => `<rect x="${x + col * size}" y="${y + row * size}" width="${size + .4}" height="${size + .4}" fill="${color}"/>`).join("")}</g>`;
 }
 
 function cardSvg(project, mode) {
@@ -103,18 +103,18 @@ function cardSvg(project, mode) {
     .cta{font:700 10px Verdana,Arial,sans-serif;letter-spacing:1px;fill:${p.ink}}
   </style>
   <rect x="4" y="4" width="272" height="232" rx="24" fill="${p.panel}" stroke="${p.border}" stroke-width="2"/>
-  <circle cx="36" cy="37" r="17" fill="#6F9146"/>
-  <circle cx="36" cy="37" r="12" fill="none" stroke="#F8E7A2" stroke-opacity=".8"/>
+  <circle cx="36" cy="37" r="17" fill="${p.purple}"/>
+  <circle cx="36" cy="37" r="12" fill="none" stroke="${p.cyan}" stroke-opacity=".9" stroke-width="1.5"/>
   <text x="36" y="42" text-anchor="middle" fill="#FFFFFF" font-family="Verdana,Arial,sans-serif" font-size="14" font-weight="700">${project.letter}</text>
-  <text x="62" y="40" class="eyebrow">FEATURED BUILD</text>
-  ${flower(246, 34, 12, p)}
+  <text x="62" y="40" class="eyebrow">QUEST BUILD</text>
+  ${pixelHeart(232, 24, 3, "#EF5FC6")}
   <text x="22" y="78" class="name">${escapeXml(project.name)}</text>
   <text x="22" y="103" class="body">${escapeXml(project.description[0])}</text>
   <text x="22" y="123" class="body">${escapeXml(project.description[1])}</text>
   ${chips}
   <path d="M22 216h236" stroke="${p.border}" stroke-width="1"/>
   <text x="22" y="229" class="cta">OPEN REPOSITORY</text>
-  <path d="M232 224h22m-7-7 7 7-7 7" fill="none" stroke="#719348" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M232 224h22m-7-7 7 7-7 7" fill="none" stroke="${p.cyan}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>`;
 }
 
