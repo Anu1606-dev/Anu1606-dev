@@ -73,16 +73,16 @@ const topLanguages = [...languageSizes.entries()]
 
 const palettes = {
   light: {
-    background: "#FCFBFF", panel: "#F8F7FF", border: "#C9BDF0", ink: "#2D214F", muted: "#675C83",
-    levels: ["#EEEAF8", "#D3C9FF", "#A991FF", "#7F5CE8", "#E64EA9"],
-    accents: ["#19AFCB", "#8055E8", "#E54FA9", "#D98B19"],
-    tiles: ["#E7F7FC", "#F0E9FF", "#FFE8F5"],
+    background: "#FFF9FD", panel: "#FFF6FC", border: "#DABAE7", ink: "#39234F", muted: "#766082",
+    levels: ["#F7EDF8", "#EBCDE9", "#CF9DE1", "#A774E3", "#EB60B8"],
+    accents: ["#ED5CAF", "#9865DE", "#5AC6D3", "#F0BD5A"],
+    tiles: ["#FFF0F8", "#F0E9FF", "#E8F9FC"],
   },
   dark: {
-    background: "#0B0D18", panel: "#13172A", border: "#6551A6", ink: "#F5EDFF", muted: "#C5B9E2",
-    levels: ["#191D32", "#303D63", "#287C9B", "#9655E8", "#FF4FC7"],
-    accents: ["#4AE8FF", "#AB78FF", "#FF59CC", "#FFD166"],
-    tiles: ["#172B3A", "#27203F", "#3A1E3A"],
+    background: "#120C1D", panel: "#1B1429", border: "#815991", ink: "#FFF2FF", muted: "#D7C6E3",
+    levels: ["#25172D", "#58304E", "#884A9C", "#C05FD4", "#FF70C8"],
+    accents: ["#FF76D2", "#BD7CFA", "#75DDE4", "#FFD884"],
+    tiles: ["#3A1B36", "#2D1E44", "#18353D"],
   },
 };
 
@@ -195,7 +195,7 @@ function contributionsSvg(mode) {
       const row = new Date(`${day.date}T12:00:00Z`).getUTCDay();
       const level = levelIndex[day.contributionLevel] ?? 0;
       const title = `${day.contributionCount} contribution${day.contributionCount === 1 ? "" : "s"} on ${day.date}`;
-      squares.push(`<rect x="${x}" y="${gridY + row * step}" width="${cell}" height="${cell}" rx="3" fill="${p.levels[level]}" stroke="${mode === "dark" ? "#252940" : "#DCD5EE"}" stroke-width=".7"><title>${escapeXml(title)}</title></rect>`);
+      squares.push(`<rect x="${x}" y="${gridY + row * step}" width="${cell}" height="${cell}" rx="3" fill="${p.levels[level]}" stroke="${mode === "dark" ? "#34253E" : "#EBD9EC"}" stroke-width=".7"><title>${escapeXml(title)}</title></rect>`);
     }
   });
 

@@ -15,7 +15,7 @@
 
 </div>
 
-## 🕹️ Player HUD
+## 🎀 Player HUD
 
 <p align="center">
   <picture>
@@ -38,7 +38,7 @@
   </picture>
 </p>
 
-## 👾 Contribution Quest · Commit Grid
+## 🩷 Contribution Quest · Commit Grid
 
 <p align="center">
   <picture>
@@ -53,7 +53,7 @@
   </picture>
 </p>
 
-## 🎯 Current Quests · Featured Builds
+## ✨ Current Quests · Featured Builds
 
 <div align="center">
   <a href="https://github.com/Anu1606-dev/Nexora">
@@ -100,4 +100,4 @@
   <a href="https://github.com/Anu1606-dev/cloud-devops-ai-labs">Cloud + DevOps AI Labs</a>
 </sub></p>
 
-<p align="center"><sub>Thanks for visiting my player profile · keep building, keep leveling up ✨</sub></p>
+<p align="center"><sub>Built with curiosity, care, and a little extra sparkle ✨💖</sub></p>

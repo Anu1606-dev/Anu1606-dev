@@ -2,16 +2,16 @@ import { mkdir, writeFile } from "node:fs/promises";
 
 const palettes = {
   light: {
-    bg: ["#F6F3FF", "#E9F8FF", "#FFF0FA"], panel: "#FCFBFF", border: "#B9A8F2",
-    ink: "#2D214F", muted: "#62597C", purple: "#8055E8", pink: "#E54FA9",
-    cyan: "#19AFCB", yellow: "#D98B19", green: "#54A87D", screen: "#E9E2FF",
-    skin: "#F4C8B4", hair: "#7158A8", hoodie: "#9A6BE8", white: "#FFFFFF",
+    bg: ["#FFF2F8", "#F1EBFF", "#EAF9FF"], panel: "#FFF9FD", border: "#D9B5E9",
+    ink: "#39234F", muted: "#766082", purple: "#965DE0", pink: "#E94FAE",
+    cyan: "#51C9D6", yellow: "#F2C363", green: "#79B994", screen: "#F0E8FF",
+    skin: "#F6D1C1", hair: "#9659B8", hoodie: "#D878BE", white: "#FFFFFF",
   },
   dark: {
-    bg: ["#0B0D18", "#14162B", "#291535"], panel: "#13172A", border: "#6551A6",
-    ink: "#F5EDFF", muted: "#C5B9E2", purple: "#AB78FF", pink: "#FF59CC",
-    cyan: "#4AE8FF", yellow: "#FFD166", green: "#62DDB2", screen: "#202342",
-    skin: "#F4C8B4", hair: "#C29AFF", hoodie: "#8056CB", white: "#FFFFFF",
+    bg: ["#120C1D", "#1D1330", "#301538"], panel: "#1B1429", border: "#815991",
+    ink: "#FFF2FF", muted: "#D7C6E3", purple: "#BD7CFA", pink: "#FF76D2",
+    cyan: "#75DDE4", yellow: "#FFD884", green: "#9FE1C1", screen: "#2A1C3E",
+    skin: "#F6D1C1", hair: "#D0A2FF", hoodie: "#B667D0", white: "#FFFFFF",
   },
 };
 
@@ -45,7 +45,7 @@ function headerSvg(mode) {
   <text x="46" y="202" fill="${p.muted}" font-family="Verdana,Arial,sans-serif" font-size="14">Currently exploring cloud architecture, observability and RAG evaluation.</text>
   <rect x="44" y="220" width="167" height="27" rx="13.5" fill="${p.panel}" stroke="${p.cyan}"/><text x="60" y="238" fill="${p.ink}" font-family="Verdana,Arial,sans-serif" font-size="11" font-weight="700">BUILD · SHIP · LEARN</text>
   <rect x="222" y="220" width="171" height="27" rx="13.5" fill="${p.panel}" stroke="${p.pink}"/><text x="239" y="238" fill="${p.ink}" font-family="Verdana,Arial,sans-serif" font-size="11" font-weight="700">QUEST: MAKE IT USEFUL</text>
-  ${star(685, 60, 10, p.yellow)}${star(722, 101, 6, p.cyan)}${star(1124, 82, 8, p.pink)}${heart(1082, 226, 5, p.pink)}
+  ${star(685, 60, 10, p.pink)}${star(722, 101, 6, p.yellow)}${star(1124, 82, 8, p.pink)}${heart(1082, 226, 5, p.pink)}${heart(702, 176, 3, p.purple)}
   <path d="M674 228h486" stroke="url(#glow-${mode})" stroke-width="3" stroke-linecap="round" opacity=".9"/>
   <rect x="745" y="39" width="179" height="101" rx="9" fill="${p.panel}" stroke="${p.cyan}" stroke-width="2"/>
   <rect x="754" y="48" width="161" height="80" rx="4" fill="${p.screen}"/>
@@ -58,15 +58,17 @@ function headerSvg(mode) {
   <path d="M795 151q-7-36 27-43 37 5 29 43l-7 17h-44Z" fill="${p.hair}" stroke="${p.pink}" stroke-width="2"/>
   <ellipse cx="822" cy="150" rx="24" ry="29" fill="${p.skin}" stroke="${p.ink}" stroke-width="1.4"/>
   <path d="M799 146q-2-37 26-39 29 4 23 39l-8-15q-17 8-35-2Z" fill="${p.hair}"/>
-  <path d="M801 139q-10-2-9 12 2 9 11 7m41-19q10-2 9 12-2 9-11 7" fill="none" stroke="${p.cyan}" stroke-width="5" stroke-linecap="round"/>
+  <path d="M801 139q-10-2-9 12 2 9 11 7m41-19q10-2 9 12-2 9-11 7" fill="none" stroke="${p.pink}" stroke-width="5" stroke-linecap="round"/>
+  <path d="M815 114q-11-9-18-2 3 12 18 8m3-6q10-9 17-2-3 12-17 8" fill="${p.pink}" stroke="${p.purple}" stroke-width="1.5"/><circle cx="817" cy="116" r="3" fill="${p.yellow}"/>
   <circle cx="814" cy="151" r="2" fill="${p.ink}"/><circle cx="831" cy="151" r="2" fill="${p.ink}"/><path d="M817 163q7 6 13 0" fill="none" stroke="${p.pink}" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="806" cy="160" r="3" fill="${p.pink}" opacity=".55"/><circle cx="839" cy="160" r="3" fill="${p.pink}" opacity=".55"/>
   <path d="M786 181q35-24 69 0l11 44h-96Z" fill="${p.hoodie}" stroke="${p.purple}" stroke-width="2"/>
   <path d="M785 196l-22 20m91-20 21 17" stroke="${p.skin}" stroke-width="8" stroke-linecap="round"/>
   <rect x="824" y="190" width="114" height="52" rx="7" fill="${p.panel}" stroke="url(#glow-${mode})" stroke-width="3"/>
   <path d="M838 204h40m-40 10h77m-77 10h51" stroke="${p.cyan}" stroke-width="3" stroke-linecap="round"/>
   <path d="M811 244h143l13 8H798Z" fill="${p.purple}" stroke="${p.border}" stroke-width="1.5"/>
   <rect x="1012" y="189" width="83" height="36" rx="18" fill="${p.panel}" stroke="${p.pink}" stroke-width="2"/>
-  <circle cx="1032" cy="207" r="8" fill="${p.screen}" stroke="${p.cyan}"/><path d="M1032 201v12m-6-6h12" stroke="${p.cyan}" stroke-width="2"/>
+  <circle cx="1032" cy="207" r="8" fill="${p.screen}" stroke="${p.pink}"/><path d="M1032 201v12m-6-6h12" stroke="${p.pink}" stroke-width="2"/>
   <circle cx="1065" cy="202" r="4" fill="${p.pink}"/><circle cx="1077" cy="212" r="4" fill="${p.yellow}"/>
   <path d="M1136 225v-47m0 20q-27-32-31-8 20 18 31 8m0 5q26-32 31-8-17 17-31 8" fill="none" stroke="${p.green}" stroke-width="3"/>
 </svg>`;

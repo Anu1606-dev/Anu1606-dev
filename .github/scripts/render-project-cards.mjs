@@ -33,30 +33,32 @@ const projects = [
 
 const palettes = {
   light: {
-    panel: "#FCFBFF",
-    border: "#B9A8F2",
-    ink: "#2D214F",
-    muted: "#62597C",
-    blue: "#DDF5FF",
-    lilac: "#E9E0FF",
-    yellow: "#FFF0C5",
+    panel: "#FFF9FD",
+    border: "#DABAE7",
+    ink: "#39234F",
+    muted: "#766082",
+    blue: "#E4F8FD",
+    lilac: "#F0E1FF",
+    yellow: "#FFF0CF",
     pink: "#FFE0F3",
-    chipInk: "#3D2D66",
-    purple: "#8055E8",
-    cyan: "#19AFCB",
+    chipInk: "#512D69",
+    purple: "#9865DE",
+    cyan: "#5AC6D3",
+    rose: "#E94FAE",
   },
   dark: {
-    panel: "#13172A",
-    border: "#6551A6",
-    ink: "#F5EDFF",
-    muted: "#C5B9E2",
-    blue: "#172D4A",
-    lilac: "#302148",
-    yellow: "#413516",
-    pink: "#3D1B38",
-    chipInk: "#EEE3FF",
-    purple: "#AB78FF",
-    cyan: "#4AE8FF",
+    panel: "#1B1429",
+    border: "#815991",
+    ink: "#FFF2FF",
+    muted: "#D7C6E3",
+    blue: "#18313B",
+    lilac: "#392044",
+    yellow: "#47331F",
+    pink: "#48203F",
+    chipInk: "#F4DFF2",
+    purple: "#BD7CFA",
+    cyan: "#75DDE4",
+    rose: "#FF76D2",
   },
 };
 
@@ -104,17 +106,17 @@ function cardSvg(project, mode) {
   </style>
   <rect x="4" y="4" width="272" height="232" rx="24" fill="${p.panel}" stroke="${p.border}" stroke-width="2"/>
   <circle cx="36" cy="37" r="17" fill="${p.purple}"/>
-  <circle cx="36" cy="37" r="12" fill="none" stroke="${p.cyan}" stroke-opacity=".9" stroke-width="1.5"/>
+  <circle cx="36" cy="37" r="12" fill="none" stroke="${p.rose}" stroke-opacity=".95" stroke-width="1.5"/>
   <text x="36" y="42" text-anchor="middle" fill="#FFFFFF" font-family="Verdana,Arial,sans-serif" font-size="14" font-weight="700">${project.letter}</text>
   <text x="62" y="40" class="eyebrow">QUEST BUILD</text>
-  ${pixelHeart(232, 24, 3, "#EF5FC6")}
+  ${pixelHeart(232, 24, 3, p.rose)}
   <text x="22" y="78" class="name">${escapeXml(project.name)}</text>
   <text x="22" y="103" class="body">${escapeXml(project.description[0])}</text>
   <text x="22" y="123" class="body">${escapeXml(project.description[1])}</text>
   ${chips}
   <path d="M22 216h236" stroke="${p.border}" stroke-width="1"/>
   <text x="22" y="229" class="cta">OPEN REPOSITORY</text>
-  <path d="M232 224h22m-7-7 7 7-7 7" fill="none" stroke="${p.cyan}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M232 224h22m-7-7 7 7-7 7" fill="none" stroke="${p.rose}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>`;
 }
 
