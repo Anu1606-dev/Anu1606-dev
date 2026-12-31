@@ -1,4 +1,4 @@
-name: Generate contribution snake
+name: Publish contribution graph and snake
 
 on:
   schedule:
@@ -19,7 +19,7 @@ jobs:
       - name: Check out profile repository
         uses: actions/checkout@v4
 
-      - name: Generate live profile widgets
+      - name: Generate live contribution calendar
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USER: ${{ github.repository_owner }}
