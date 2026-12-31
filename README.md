@@ -1,18 +1,8 @@
 <div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/arcade-header-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/arcade-header-light.svg" />
-  <img src="./assets/arcade-header-light.svg" width="100%" alt="Anushka Sarkar, full-stack developer focused on applied AI and cloud engineering." />
-</picture>
-
-<p>
-  <a href="https://anu-devfolio.vercel.app/">Portfolio</a> ·
-  <a href="https://linkedin.com/in/anushka-sarkar-07b2502b9">LinkedIn</a> ·
-  <a href="mailto:sarkaranushka614@gmail.com">Email</a> ·
-  <a href="https://github.com/Anu1606-dev?tab=repositories">Project library</a>
-</p>
-
+  <a href="https://www.youtube-nocookie.com/embed/XMeWKX07BmY?autoplay=1&amp;mute=1&amp;loop=1&amp;playlist=XMeWKX07BmY" title="Open the video with autoplay and mute enabled">
+    <img src="./assets/cat-video-poster.png" width="100%" alt="Video preview: a black cat at a laptop with the caption ‘Just trying my best’. Click to open the video player muted." />
+  </a>
+  <p><sub>▶ Click to play · opens muted on YouTube</sub></p>
 </div>
 
 ## 🌿 GitHub Activity
@@ -30,6 +20,24 @@
   </picture>
 </p>
 
+<p align="center">
+  <img src="./assets/cats-coding-banner.png" width="62%" alt="A playful collage of cats around the message ‘hei, let's do the work’." />
+</p>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/arcade-header-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/arcade-header-light.svg" />
+    <img src="./assets/arcade-header-light.svg" width="100%" alt="Anushka Sarkar, full-stack developer focused on applied AI and cloud engineering." />
+  </picture>
+  <p>
+    <a href="https://anu-devfolio.vercel.app/">Portfolio</a> ·
+    <a href="https://linkedin.com/in/anushka-sarkar-07b2502b9">LinkedIn</a> ·
+    <a href="mailto:sarkaranushka614@gmail.com">Email</a> ·
+    <a href="https://github.com/Anu1606-dev?tab=repositories">Project library</a>
+  </p>
+</div>
+
 ## 👩🏻‍💻 About & GitHub Stats
 
 <p align="center">
@@ -43,6 +51,11 @@
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Anu1606-dev/Anu1606-dev/output/arcade-stats-light.svg" />
     <img src="https://raw.githubusercontent.com/Anu1606-dev/Anu1606-dev/output/arcade-stats-light.svg" width="48%" alt="Live GitHub stats: commits, pull requests, and stars received." />
   </picture>
+</p>
+
+<p align="center">
+  <img src="./assets/cat-code-session.png" width="220" alt="A cat reaching toward a laptop during a coding session." />
+  <br /><sub>Desk-side code review, courtesy of the cat 🐾</sub>
 </p>
 
 ## 🧩 Tech Stack
