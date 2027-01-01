@@ -118,28 +118,120 @@ function makeFrame(base, width, height, frameIndex) {
   return frame;
 }
 
-function quantize332(rgb) {
+function quantize(rgb, lookup) {
   const indices = new Uint8Array(rgb.length / 3);
   for (let pixel = 0; pixel < indices.length; pixel += 1) {
     const offset = pixel * 3;
-    indices[pixel] = (rgb[offset] >> 5) << 5 | (rgb[offset + 1] >> 5) << 2 | (rgb[offset + 2] >> 6);
+    const key = (rgb[offset] >> 3) << 10 | (rgb[offset + 1] >> 3) << 5 | (rgb[offset + 2] >> 3);
+    indices[pixel] = lookup[key];
   }
   return indices;
 }
 
-function makePalette() {
-  const palette = Buffer.alloc(256 * 3);
-  for (let red = 0; red < 8; red += 1) {
-    for (let green = 0; green < 8; green += 1) {
-      for (let blue = 0; blue < 4; blue += 1) {
-        const index = (red << 5) | (green << 2) | blue;
-        palette[index * 3] = Math.round(red * 255 / 7);
-        palette[index * 3 + 1] = Math.round(green * 255 / 7);
-        palette[index * 3 + 2] = Math.round(blue * 255 / 3);
-      }
+function makePalette(frames) {
+  const binCount = 32 * 32 * 32;
+  const counts = new Uint32Array(binCount);
+  const redSums = new Float64Array(binCount);
+  const greenSums = new Float64Array(binCount);
+  const blueSums = new Float64Array(binCount);
+
+  for (const frame of frames) {
+    for (let offset = 0; offset < frame.length; offset += 3) {
+      const red = frame[offset];
+      const green = frame[offset + 1];
+      const blue = frame[offset + 2];
+      const key = (red >> 3) << 10 | (green >> 3) << 5 | (blue >> 3);
+      counts[key] += 1;
+      redSums[key] += red;
+      greenSums[key] += green;
+      blueSums[key] += blue;
     }
   }
-  return palette;
+
+  const entries = [];
+  for (let key = 0; key < binCount; key += 1) {
+    if (!counts[key]) continue;
+    entries.push({
+      count: counts[key],
+      red: redSums[key] / counts[key],
+      green: greenSums[key] / counts[key],
+      blue: blueSums[key] / counts[key],
+    });
+  }
+
+  const boxes = [entries];
+  while (boxes.length < 253) {
+    let chosenIndex = -1;
+    let chosenChannel = "red";
+    let chosenScore = -1;
+
+    for (let index = 0; index < boxes.length; index += 1) {
+      const box = boxes[index];
+      if (box.length < 2) continue;
+      const ranges = ["red", "green", "blue"].map((channel) => {
+        let min = 255;
+        let max = 0;
+        for (const entry of box) {
+          min = Math.min(min, entry[channel]);
+          max = Math.max(max, entry[channel]);
+        }
+        return { channel, range: max - min };
+      });
+      const widest = ranges.reduce((best, current) => current.range > best.range ? current : best);
+      const score = widest.range * box.reduce((sum, entry) => sum + entry.count, 0);
+      if (score > chosenScore) {
+        chosenScore = score;
+        chosenIndex = index;
+        chosenChannel = widest.channel;
+      }
+    }
+
+    if (chosenIndex < 0) break;
+    const box = boxes[chosenIndex].sort((left, right) => left[chosenChannel] - right[chosenChannel]);
+    const halfWeight = box.reduce((sum, entry) => sum + entry.count, 0) / 2;
+    let weight = 0;
+    let split = 1;
+    for (; split < box.length; split += 1) {
+      weight += box[split - 1].count;
+      if (weight >= halfWeight) break;
+    }
+    boxes.splice(chosenIndex, 1, box.slice(0, split), box.slice(split));
+  }
+
+  const colors = [[123, 91, 154], [216, 120, 165], [255, 250, 255]];
+  for (const box of boxes) {
+    const weight = box.reduce((sum, entry) => sum + entry.count, 0);
+    const red = box.reduce((sum, entry) => sum + entry.red * entry.count, 0) / weight;
+    const green = box.reduce((sum, entry) => sum + entry.green * entry.count, 0) / weight;
+    const blue = box.reduce((sum, entry) => sum + entry.blue * entry.count, 0) / weight;
+    colors.push([Math.round(red), Math.round(green), Math.round(blue)]);
+  }
+
+  const palette = Buffer.alloc(256 * 3);
+  colors.slice(0, 256).forEach((color, index) => {
+    palette[index * 3] = color[0];
+    palette[index * 3 + 1] = color[1];
+    palette[index * 3 + 2] = color[2];
+  });
+
+  const lookup = new Uint8Array(binCount);
+  for (let key = 0; key < binCount; key += 1) {
+    const red = (key >> 10) * 8 + 4;
+    const green = (key >> 5 & 31) * 8 + 4;
+    const blue = (key & 31) * 8 + 4;
+    let bestIndex = 0;
+    let bestDistance = Infinity;
+    for (let index = 0; index < Math.min(colors.length, 256); index += 1) {
+      const color = colors[index];
+      const distance = (red - color[0]) ** 2 + (green - color[1]) ** 2 + (blue - color[2]) ** 2;
+      if (distance < bestDistance) {
+        bestDistance = distance;
+        bestIndex = index;
+      }
+    }
+    lookup[key] = bestIndex;
+  }
+  return { palette, lookup };
 }
 
 function encodeLzw(indices) {
@@ -188,7 +280,7 @@ function dataSubBlocks(data) {
 }
 
 function encodeGif(width, height, frames) {
-  const palette = makePalette();
+  const { palette, lookup } = makePalette(frames);
   const parts = [
     Buffer.from("GIF89a", "ascii"),
     littleEndian16(width), littleEndian16(height),
@@ -206,7 +298,7 @@ function encodeGif(width, height, frames) {
       Buffer.from([0x2c]),
       littleEndian16(0), littleEndian16(0), littleEndian16(width), littleEndian16(height),
       Buffer.from([0x00, 0x08]),
-      dataSubBlocks(encodeLzw(quantize332(frame))),
+      dataSubBlocks(encodeLzw(quantize(frame, lookup))),
     );
   }
   parts.push(Buffer.from([0x3b]));
