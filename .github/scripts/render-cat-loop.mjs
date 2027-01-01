@@ -149,13 +149,10 @@ function encodeLzw(indices) {
   const output = [];
   let accumulator = 0;
   let bitCount = 0;
-  let codeSize = minimumCodeSize + 1;
-  let nextCode = endCode + 1;
-  let dictionary = new Map();
 
   function writeCode(code) {
     accumulator |= code << bitCount;
-    bitCount += codeSize;
+    bitCount += minimumCodeSize + 1;
     while (bitCount >= 8) {
       output.push(accumulator & 255);
       accumulator >>>= 8;
@@ -163,35 +160,14 @@ function encodeLzw(indices) {
     }
   }
 
-  function resetDictionary() {
-    dictionary = new Map();
-    codeSize = minimumCodeSize + 1;
-    nextCode = endCode + 1;
+  // Literal-only blocks keep every code at 9 bits. Clear the decoder dictionary
+  // before it reaches the 10-bit boundary, avoiding browser-specific LZW drift.
+  const literalBlockLength = 200;
+  for (let start = 0; start < indices.length; start += literalBlockLength) {
+    writeCode(clearCode);
+    const end = Math.min(start + literalBlockLength, indices.length);
+    for (let index = start; index < end; index += 1) writeCode(indices[index]);
   }
-
-  writeCode(clearCode);
-  let prefix = indices[0];
-  for (let index = 1; index < indices.length; index += 1) {
-    const symbol = indices[index];
-    const key = prefix * 256 + symbol;
-    const found = dictionary.get(key);
-    if (found !== undefined) {
-      prefix = found;
-      continue;
-    }
-
-    writeCode(prefix);
-    if (nextCode < 4096) {
-      dictionary.set(key, nextCode);
-      nextCode += 1;
-      if (nextCode === (1 << codeSize) && codeSize < 12) codeSize += 1;
-    } else {
-      writeCode(clearCode);
-      resetDictionary();
-    }
-    prefix = symbol;
-  }
-  writeCode(prefix);
   writeCode(endCode);
   if (bitCount) output.push(accumulator & 255);
   return Buffer.from(output);
