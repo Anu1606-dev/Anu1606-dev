@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://www.youtube-nocookie.com/embed/XMeWKX07BmY?autoplay=1&amp;mute=1&amp;loop=1&amp;playlist=XMeWKX07BmY" title="Open the video with autoplay and mute enabled">
-    <img src="./assets/cat-video-poster.png" width="100%" alt="Video preview: a black cat at a laptop with the caption ‘Just trying my best’. Click to open the video player muted." />
+    <img src="./assets/cat-coding-loop.gif" width="100%" alt="Looping cat-at-laptop animation with a blinking code cursor and soft sparkles. Click to open Anushka's video muted." />
   </a>
   <p><sub>▶ Click to play · muted video</sub></p>
 </div>
