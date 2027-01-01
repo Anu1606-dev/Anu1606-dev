@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://www.youtube-nocookie.com/embed/XMeWKX07BmY?autoplay=1&amp;mute=1&amp;loop=1&amp;playlist=XMeWKX07BmY" title="Open the video with autoplay and mute enabled">
-    <img src="https://raw.githubusercontent.com/Anu1606-dev/Anu1606-dev/main/assets/cat-coding-loop.gif?v=cf5f387" width="736" height="414" alt="Looping cat-at-laptop animation with a blinking code cursor and soft sparkles. Click to open Anushka's video muted." />
+    <img src="./assets/cat-coding-loop.gif?v=a2a7c2d" width="736" height="414" alt="Looping cat-at-laptop animation with a blinking code cursor and soft sparkles. Click to open Anushka's video muted." />
   </a>
   <p><sub>▶ Click to play · muted video</sub></p>
 </div>
